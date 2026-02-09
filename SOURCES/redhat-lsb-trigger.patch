@@ -1,5 +1,5 @@
---- redhat_lsb_trigger.c.triggerfix	2008-04-16 18:50:14.000000000 +0100
-+++ redhat_lsb_trigger.c	2011-09-14 11:50:42.563080000 +0100
+--- a/redhat_lsb_trigger.c.triggerfix	2008-04-16 18:50:14.000000000 +0100
++++ b/redhat_lsb_trigger.c	2011-09-14 11:50:42.563080000 +0100
 @@ -423,10 +423,76 @@
  #define is_ia64() 0
  #endif
