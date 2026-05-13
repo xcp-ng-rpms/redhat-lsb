@@ -17,7 +17,7 @@
 Summary: Implementation of Linux Standard Base specification
 Name: redhat-lsb
 Version: 4.1
-Release: %{?xsrel}%{?dist}
+Release: %{?xsrel}.1%{?dist}
 URL: http://www.linuxfoundation.org/collaborate/workgroups/lsb
 Source0: redhat-lsb-4.1-1.tar.bz2
 Patch0: lsb-release-3.1-update-init-functions.patch
@@ -28,6 +28,7 @@ Patch4: redhat-lsb-aarch64.patch
 Patch5: redhat-lsb-centos-fix-release.patch
 License: GPLv2
 Group: System Environment/Base
+BuildRequires: gcc
 BuildRequires: glibc-static
 ExclusiveArch: x86_64
 
@@ -355,6 +356,9 @@ os.remove("%{_datadir}/lsb")
 
 
 %changelog
+* Wed May 13 2026 Philippe Coval <philippe.coval@vates.tech> - 4.1-28.2.1
+- Add gcc to BuildRequires
+
 * Thu Mar 13 2025 Deli Zhang <deli.zhang@cloud.com> - 4.1-28.2
 - CP-53516: Drop useless sub packages
 
