@@ -17,7 +17,7 @@
 Summary: Implementation of Linux Standard Base specification
 Name: redhat-lsb
 Version: 4.1
-Release: %{?xsrel}.1%{?dist}
+Release: %{?xsrel}.1~XCPNG2960.2%{?dist}
 URL: http://www.linuxfoundation.org/collaborate/workgroups/lsb
 Source0: redhat-lsb-4.1-1.tar.bz2
 Patch0: lsb-release-3.1-update-init-functions.patch
